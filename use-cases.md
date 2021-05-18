@@ -1,6 +1,12 @@
 # Use Cases - not completed!
 
-This page is intent to describe the most common **use cases** of **species/biotic/biological/interspecific/ interactions**.
+This page is intent to describe the most common **use cases** of **species/biotic/biological/interspecific interactions**.
+
+- [Plant-Pollinator Interaction](#plant-pollinattor-interactions)
+  - [General use case for plant-pollinator interactions](#general-use-case-for-plant-pollinator-interactions)
+  - [Plant-pollinator interactions with associated measurements](#plant-pollinator-interactions-with-associated-measurements)
+- [Interaction from e-DNA data](#e-dna)
+
 
 ## Plant-Pollinator Interactions
 

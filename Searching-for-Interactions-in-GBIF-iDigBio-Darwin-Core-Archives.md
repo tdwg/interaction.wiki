@@ -18,7 +18,11 @@ Term/Class | #Records | % |
 **`http://rs.tdwg.org/dwc/terms/Taxon`** | 1,521 | 0.06%
 **`http://rs.tdwg.org/dwc/terms/ResourceRelationship`** | 677 | 0.03%
 **`http://rs.tdwg.org/dwc/terms/occurrenceRemarks`** | 35 | <0.01%
-**`TOTAL`** | 2,448,026 | 100%
+**TOTAL** | 2,448,026 | 100%
+
+## Interactions by Taxa
+
+
 
 
 

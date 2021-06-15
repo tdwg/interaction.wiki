@@ -1,5 +1,22 @@
 # Searching for Interactions in GBIF/iDigBio Darwin Core Archives
 
+## System specification
+
+Property | Value |
+--- | --- |
+#CPU's | `16` |
+RAM | `30G` |
+OS | `Ubuntu 20.04.02 LTS` |
+SSD | `0.5T` |
+Elton version | `0.10.13` |
+Preston version | `0.2.5` |
+Nomer version | `0.1.27` |
+
+
+## Steps to reproduce
+
+## Remote mirror
+
 A total of **38,268** DwC-Archives are downloaded and processed using [`elton`](https://github.com/globalbioticinteractions/elton). `elton` is capable to find **interactions** records documented in many different ways in DwC-Archives (e.g. `associatedTaxa`, `associatedOccurrences`, `resourceRelantionship`, `occurrenceRemarks`, `description`). 
 
 A total of **206,894,040** records were scanned from the DwC-Archives. The total number of records which include **potential interactions** data (i.e. interaction types (un)recognized by `elton`) was **2,448,044**. The number of recognized interactions was **1,601,092**. It corresponds to **65.4%** of the total number of **potential interactions** and **0.77%** of the total number records scanned.

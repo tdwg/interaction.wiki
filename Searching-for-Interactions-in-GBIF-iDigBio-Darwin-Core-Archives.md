@@ -15,9 +15,37 @@ Nomer version | `0.1.27` |
 
 ## Steps to reproduce
 
-## Remote mirror
+The results presented here can be reproduced by the following steps:
 
-A total of **38,268** DwC-Archives are downloaded and processed using [`elton`](https://github.com/globalbioticinteractions/elton). `elton` is capable to find **interactions** records documented in many different ways in DwC-Archives (e.g. `associatedTaxa`, `associatedOccurrences`, `resourceRelantionship`, `occurrenceRemarks`, `description`). 
+- Clone the repository [https://github.com/zedomel/globi-dwca-index](https://github.com/zedomel/globi-dwca-index):
+```
+git clone https://github.com/zedomel/globi-dwca-index
+```
+- Download and install [`preston`](https://github.com/bio-guoda/preston)
+- Download and install [`elton`](https://github.com/globalbioticinteractions/elton)
+- Execute `preston-dwca-interactons.sh` script (optionally the `OUTPUT_DIR` can be specified):
+```
+bash preston-dwca-interactons.sh <output_dir>
+```
+
+The script will use the latest version of the **biodiversity dataset graph** at [https://deeplinker.bio](https://deeplinker.bio). 
+
+**QUERY_HASH**/**PROVENANCE HASH**: `hash://sha256/810b22c16e1a3911c6eecfca348758d3ffd5b29fc36990015cda6427bdde2233`
+
+## Results
+
+
+Number of datasets (DwC-A) | 55,928 |
+---| --- |
+Number of Records scanned | 574,715,196 |
+Number of potential interactions* | XXX |
+Number of recognized interactions** | XXX |
+
+\* *Total of potential interactions*: includes all DwC-A records which has **non-empty** values for any term indexed by `elton`. 
+ 
+** *Total of recognized interactions*: includes all DwC-A records which has **valid** values for any term indexed by `elton`. A record is valid if it contains a recognized **interaction type** (see [interaction types mappings]() for a list of recognized interaction types) and non-empty taxonomic names for the `sourceTaxon` and `targetTaxon`.
+
+A total of **38,268** DwC-Archives are downloaded from  and processed using [`elton`](https://github.com/globalbioticinteractions/elton). `elton` is capable to find **interactions** records documented in many different ways in DwC-Archives (e.g. `associatedTaxa`, `associatedOccurrences`, `resourceRelantionship`, `occurrenceRemarks`, `description`). 
 
 A total of **206,894,040** records were scanned from the DwC-Archives. The total number of records which include **potential interactions** data (i.e. interaction types (un)recognized by `elton`) was **2,448,044**. The number of recognized interactions was **1,601,092**. It corresponds to **65.4%** of the total number of **potential interactions** and **0.77%** of the total number records scanned.
 

@@ -37,33 +37,65 @@ The script will use the latest version of the **biodiversity dataset graph** at 
 
 Number of datasets (DwC-A) | 55,928 |
 ---| --- |
-Number of Records scanned | 574,715,196 |
-Number of potential interactions* | XXX |
-Number of recognized interactions** | XXX |
+Number of Records scanned | **574,715,196** |
+Number of potential interactions* | **8,300,191** |
+Number of recognized interactions** | **5,080,837** |
 
 \* *Total of potential interactions*: includes all DwC-A records which has **non-empty** values for any term indexed by `elton`. 
  
-** *Total of recognized interactions*: includes all DwC-A records which has **valid** values for any term indexed by `elton`. A record is valid if it contains a recognized **interaction type** (see [interaction types mappings]() for a list of recognized interaction types) and non-empty taxonomic names for the `sourceTaxon` and `targetTaxon`.
+** *Total of recognized interactions*: includes all DwC-A records which has **valid** values for any term indexed by `elton`. A record is valid if it contains a recognized **interaction type** (see [interaction types mappings]() for a list of recognized interaction types) and non-empty names for the `sourceTaxon` and `targetTaxon` (even if it is not a valid taxon name).
 
-A total of **38,268** DwC-Archives are downloaded from  and processed using [`elton`](https://github.com/globalbioticinteractions/elton). `elton` is capable to find **interactions** records documented in many different ways in DwC-Archives (e.g. `associatedTaxa`, `associatedOccurrences`, `resourceRelantionship`, `occurrenceRemarks`, `description`). 
+Examples of *recognized interactions*:
 
-A total of **206,894,040** records were scanned from the DwC-Archives. The total number of records which include **potential interactions** data (i.e. interaction types (un)recognized by `elton`) was **2,448,044**. The number of recognized interactions was **1,601,092**. It corresponds to **65.4%** of the total number of **potential interactions** and **0.77%** of the total number records scanned.
-
+sourceTaxon | interactionType | targetTaxon
+--| -- | -- |
+Schoenoplectus pungens| interactsWith | Eupatorium coelestinum |
+Pilea pumila | interactsWith | Found in close proximity to Thalictrum dasycarpum and Asarum canadense |
+Nymphaea odorata | interactsWith | also in close proximity to Utricularia vulgaris and Zizania aquatica |
+Carex grayi | interactsWith | Associated species include Fraxinus sp. |
+EFI.INT \| DFDE \| 418 \| 418 | interactsWith | Coniferae
 
 ## DwC Terms and Interactions
 
-The are many different ways to document **biological interactions** using DwC. `elton` is capable to recognize many of them, but considering the flexibility of DwC standard it may be unpractical to handle all the possibilities. Thus, biological interactions could be documented in many different ways (not recognized by `elton`), specially when expressed in *natural language* using terms such `occurrenceRemarks`.
+The are many different ways to document **biological interactions** using DwC. `elton` is capable to recognize many of them, but considering the flexibility of DwC standard it may be unpractical to handle all the possibilities. Thus, biological interactions could be documented in many different ways not recognized by `elton`, specially when expressed in *natural language* using terms such `occurrenceRemarks`.
+
+### Total number of records with *potential interactions*
 
 The total number of records per DwC term/class is show bellow (it list only terms/classes recognized by `elton`):
 Term/Class | #Records | % |
 --- | --- | --- |
-**`http://rs.tdwg.org/dwc/terms/associatedTaxa`** | 2,246,646 | 91.77%
-**`http://rs.tdwg.org/dwc/terms/associatedOccurrences`** | 195,083 | 7.97%
-**`http://rs.gbif.org/terms/1.0/Reference`** | 4,064 | 0.17%
-**`http://rs.tdwg.org/dwc/terms/Taxon`** | 1,521 | 0.06%
-**`http://rs.tdwg.org/dwc/terms/ResourceRelationship`** | 677 | 0.03%
-**`http://rs.tdwg.org/dwc/terms/occurrenceRemarks`** | 35 | <0.01%
-**TOTAL** | 2,448,026 | 100%
+http://rs.gbif.org/terms/1.0/Reference | 4091 | 0.05% |
+http://rs.tdwg.org/dwc/terms/Occurrence | 1 | 0.00% |
+http://rs.tdwg.org/dwc/terms/ResourceRelationship | 1492374 | 17.98%
+http://rs.tdwg.org/dwc/terms/ResourceRelationship \| http://rs.tdwg.org/dwc/terms/Occurrence | 86969 | 1.05% |
+http://rs.tdwg.org/dwc/terms/ResourceRelationship \| http://rs.tdwg.org/dwc/terms/Taxon | 965 | 0.01% |
+http://rs.tdwg.org/dwc/terms/Taxon | 1151 | 0.01% |
+http://rs.tdwg.org/dwc/terms/associatedOccurrences \| http://rs.tdwg.org/dwc/terms/Occurrence | 271383 | 3.27% |
+http://rs.tdwg.org/dwc/terms/associatedTaxa \| http://rs.tdwg.org/dwc/terms/Occurrence | 6350347 | 76.51% |
+http://rs.tdwg.org/dwc/terms/dynamicProperties \| http://rs.tdwg.org/dwc/terms/Occurrence | 14 | 0.00% |
+http://rs.tdwg.org/dwc/terms/occurrenceRemarks \| http://rs.tdwg.org/dwc/terms/Occurrence | 92858 | 1.12% |
+**TOTAL** | 8,300,153 | 100%
+
+### Total number of *recognized interactions*
+
+
+
+## Interaction Types
+
+The list of recognized interaction types used in this report can be found at [](). The list includes all **expressions** used by dataset authors to express any association between documented organisms, but many of them are not valid **interaction types**. Expressions in the list which don't have a respective mapping to the [`Relations Ontology`]() are ignored my `elton`, and thus, are not **valid** interactions.
+
+Interaction type | Number of Records |
+--- | --- |
+adjacentTo | 93,448
+eatenBy | 94
+eats | 67
+ectoparasiteOf | 4,399
+hasHost | 389,325
+hostOf | 38,883
+interactsWith | 4,515,410
+parasiteOf | 39,157
+visits | 12
+visitsFlowersOf | 42
 
 ## Interactions by Taxa
 

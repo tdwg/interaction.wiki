@@ -61,7 +61,8 @@ The are many different ways to document **biological interactions** using DwC. `
 
 ### Total number of records with *potential interactions*
 
-The total number of records per DwC term/class is show bellow (it list only terms/classes recognized by `elton`):
+The total number of records with *potential interactions* per DwC term/class is show bellow (it list only terms/classes indexed by `elton`).
+
 Term/Class | #Records | % |
 --- | --- | --- |
 http://rs.gbif.org/terms/1.0/Reference | 4091 | 0.05% |
@@ -74,15 +75,34 @@ http://rs.tdwg.org/dwc/terms/associatedOccurrences \| http://rs.tdwg.org/dwc/ter
 http://rs.tdwg.org/dwc/terms/associatedTaxa \| http://rs.tdwg.org/dwc/terms/Occurrence | 6350347 | 76.51% |
 http://rs.tdwg.org/dwc/terms/dynamicProperties \| http://rs.tdwg.org/dwc/terms/Occurrence | 14 | 0.00% |
 http://rs.tdwg.org/dwc/terms/occurrenceRemarks \| http://rs.tdwg.org/dwc/terms/Occurrence | 92858 | 1.12% |
-**TOTAL** | 8,300,153 | 100%
+**TOTAL** | **8,300,153** | **100%** |
 
-### Total number of *recognized interactions*
+### Total number of records with *recognized interactions*
 
+The total number of records with *recognized interactions* (ie. **valid interactions**) per DwC term/class is show bellow (it list only terms/classes indexed by `elton`).
 
+Term/Class | #Records | % |
+--- | --- | --- |
+http://rs.gbif.org/terms/1.0/Reference | 63 | 0.00% |
+http://rs.tdwg.org/dwc/terms/ResourceRelationship \| http://rs.tdwg.org/dwc/terms/Occurrence | 4,399 | 0.09%
+http://rs.tdwg.org/dwc/terms/ResourceRelationship \| http://rs.tdwg.org/dwc/terms/Taxon | 677 | 0.01% |
+http://rs.tdwg.org/dwc/terms/Taxon | 4 | 0.00% |
+http://rs.tdwg.org/dwc/terms/associatedOccurrences \| http://rs.tdwg.org/dwc/terms/Occurrence | 77,464 | 1.52% |
+http://rs.tdwg.org/dwc/terms/associatedTaxa \| http://rs.tdwg.org/dwc/terms/Occurrence | 4,905,348 | 96.55%
+http://rs.tdwg.org/dwc/terms/dynamicProperties \| http://rs.tdwg.org/dwc/terms/Occurrence | 14| 0.00%
+http://rs.tdwg.org/dwc/terms/occurrenceRemarks \| http://rs.tdwg.org/dwc/terms/Occurrence | 92,856 | 1.83%
+null | 12 | 0.00% |
+**TOTAL** | **5,080,837** | **100.00%** |
 
 ## Interaction Types
 
 The list of recognized interaction types used in this report can be found at [](). The list includes all **expressions** used by dataset authors to express any association between documented organisms, but many of them are not valid **interaction types**. Expressions in the list which don't have a respective mapping to the [`Relations Ontology`]() are ignored my `elton`, and thus, are not **valid** interactions.
+
+### Interaction types of records with *potential interactions*
+
+The *potential interactions* records contains many expressions for **interaction type** not recognized by `elton` or not valid interactions. The list of all "interaction types" (valid and invalid) can be found at [List of All Interaction Types](https://github.com/tdwg/interaction/blob/master/docs/resources/interaction_types_all.tsv).
+
+### Interaction types of records with *recognized interactions*
 
 Interaction type | Number of Records |
 --- | --- |
@@ -99,8 +119,26 @@ visitsFlowersOf | 42
 
 ## Interactions by Taxa
 
+### Kingdom
 
+We use `nomer` to find the **kingdom** of all `sourceTaxonName` in the *recognized interactions* records:
 
+```
+cat interactions.tsv.bz2 | bunzip2 | cut -f8 | awk '{print "\t"$0}' | nomer replace ncbi-taxon -p nomer.properties | sort | uniq -c
+```
+
+The `nomer.properties` file includes all default settings (`nomer properties`) and we only changed the follow line to:
+```
+nomer.schema.output=[{"column":0,"type":"path.kingdom.id"},{"column": 1,"type":"path.kingdom.name"}]
+```
+
+Kingdom | Count | \% |
+--- | --- | --- |
+Viridiplantae | 2,426,455 | 47.76% |
+Metazoa | 307,297 | 6.05% |
+Fungi | 35,429 | 0.70% |
+Not found | 2,311,656 | 45.50% |
+**TOTAL** | 5,080,837 | 100% |
 
 
 

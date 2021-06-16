@@ -132,6 +132,8 @@ The `nomer.properties` file includes all default settings (`nomer properties`) a
 nomer.schema.output=[{"column":0,"type":"path.kingdom.id"},{"column": 1,"type":"path.kingdom.name"}]
 ```
 
+#### NCBI taxonomy 
+
 Kingdom | Count | \% |
 --- | --- | --- |
 Viridiplantae | 2,426,455 | 47.76% |
@@ -140,8 +142,27 @@ Fungi | 35,429 | 0.70% |
 Not found | 2,311,656 | 45.50% |
 **TOTAL** | 5,080,837 | 100% |
 
+#### Globi Taxon Cache
 
-
+Kingdom | Count | \% |
+--- | --- | --- |
+Animalia | 628,490 | 12.37%
+Archaeplastida | 4,624 | 0.09%
+Bacteria | 220 | 0.00%
+Biota | 194| 0.00%
+Chromista | 2,662 | 0.05%
+Fungi | 56,062 | 1.10%
+Hepaticae| 18| 0.00%
+Metazoa | 8,042 | 0.16%
+Orthornavirae| 301 | 0.01%
+Pararnavirae | 1 | 0.00%
+Plantae | 2,852,619 | 56.14%
+Protista | 679 | 0.01%
+Protozoa | 303 | 0.01%
+Shotokuvirae | 12 | 0.00%
+Viridiplantae | 95,533 | 1.88%
+Not found | 1,431,077 | 28.17%
+**TOTAL** | **5,080,837** | **100.00%**
 
 
 

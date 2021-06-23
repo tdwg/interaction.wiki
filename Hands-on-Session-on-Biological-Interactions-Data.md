@@ -22,6 +22,8 @@ The session is **free** and **open** to anyone who is interested in *biological 
 
 During the registration process you will have the option to suggest a use case and submit a dataset (or a subset) which you want to work on during the session. **Submitting a use case is no guarantee that it will be covered during the session**. However, all suggested use cases will be covered in dedicated discussion on the [*TDWG Species Interaction Data Interest Group*](https://github.com/tdwg/interaction).
 
+<!-- [Register now!](https://form.jotform.com/211524262420644) -->
+
 ## Planned Activities
 
 The session will be divided into the following activities:

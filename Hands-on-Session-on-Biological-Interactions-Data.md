@@ -43,3 +43,13 @@ The selection process seeks for a balance between selecting a heterogeneous subs
 5. Create a Darwin Core Archive using the Integrated Publishing Toolkit from GBIF and/or [Darwin Core Archive Assistant](www.dwcaassistant.com): a practical exercise of how to use *IPT* and *DwCA-Assistant* to standardize datasets - (15 min per use case)
 6. Final discussions and further steps: what are the next steps to engage and help the community to share standardized interaction data? - 20 min (second day only)
 
+## Terms and Conditions
+
+By registering to the Hands-on Session I agree to the following terms and conditions:
+- Personal information provided in this form will only be used by the session organizers for internal registration purposes and will not be made publicly available.
+- The sessions of this event may be recorded. Attendees who do not wish to share their names and/or video during the session are responsible for hiding it. 
+- Dataset rights: datasets shared will not be used for any purpose aside from those specifically planned for the session. In no case will datasets be published in any platform without prior consent and conforming to the conditions agreed with the dataholder. 
+- To participate in the session internet access is needed. 
+- Attendees proposing a use case are expected to attend the sessions.
+- Submitting a use case or a dataset is no guarantee that it will be covered during the session.
+

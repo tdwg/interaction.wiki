@@ -12,8 +12,10 @@ Since there are many different use cases and due to time constraints, during the
 
 ## Calendar
 
-**Registration**: 31 July.
+**Registration**: deadline is 31 July.
+
 **Disclosure of the selected use cases**: 6 October at this page.
+
 **Hands-on session**: 13-14 October (two days sessions with duration of 2 hours each; total of 4 hours).
 
 ## Registration

@@ -28,6 +28,8 @@ The following sections illustrate the most common use cases for the *individual-
 
 ### Interaction Networks
 
+## The *Interaction Type*
+
 # Guides
 
 - [Darwin Core Text Guide]()

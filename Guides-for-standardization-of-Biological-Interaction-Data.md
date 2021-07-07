@@ -16,12 +16,10 @@
 
 # Guides
 
-## Darwin Core Text Guide
+- [Darwin Core Text Guide]()
+   - Event-ResourceRelationship (recommended)
+   - AssociatedTaxa and AssociatedOccurrences
 
-### Event-ResourceRelationship (recommended)
+- [Darwin Core XML Guide]()
 
-### AssociatedTaxa and AssociatedOccurrences
-
-## Darwin Core XML Guide
-
-## Darwin Core RDF Guide 
+- [Darwin Core RDF Guide]()

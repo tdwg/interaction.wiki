@@ -16,17 +16,17 @@ Despite, the **recommended** approach to share biological interactions is to use
 
 The following sections illustrate the most common use cases for the *individual-based view* and *species-based view*. 
 
-**Note that the *individual-based view* is the recommended framework for formatting and sharing biological interactions data**. Although, in those cases where the assumptions of *species homogeneity* holds and it is impossible to document interaction at individual levels, then the *species-based view* should be used.
+**Note that the *individual-based view* is the recommended framework for formatting and sharing biological interactions data**. Although, in those cases where the assumption of *species homogeneity* holds and it is impossible to document interaction at individual levels, then the *species-based view* should be used.
 
-## Species level interactions
-
-### Interaction Networks
-
-## Individual level interactions
+## Individual-based view
 
 ### Occurrence-Occurrence interactions
 
 ### Occurrence-Species interactions
+
+## Species-based view
+
+### Interaction Networks
 
 # Guides
 
